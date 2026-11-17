@@ -32,6 +32,7 @@ Arguments can be passed in through 2 methods, storage and macro.
 
 ## Storage 
 (functions `collimator:api/set` and `collimator:api/remove`)
+
 Arguments are passed into command storage, in `collimator:storage args`.
 
 Example:
@@ -45,6 +46,7 @@ function collimator:api/set
 
 ## Macro
 (functions `collimator:api/macro/set` and `collimator:api/macro/remove`)
+
 Arguments are passed into a macro, in `args`.
 
 Example:
