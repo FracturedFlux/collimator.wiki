@@ -35,7 +35,7 @@ Arguments can be passed in through 2 methods, storage and macro.
 Arguments are passed into command storage, in `collimator:storage args`.
 
 Example:
-```
+```mcfunction
 data modify storage collimator:storage args.id set value "foo:bar"
 data modify storage collimator:storage args.value set value <text component>
 data modify storage collimator:storage args.width set value <width>
@@ -48,7 +48,7 @@ function collimator:api/set
 Arguments are passed into a macro, in `args`.
 
 Example:
-```
+```mcfunction
 function collimator:api/macro/set {args:{id:"foo:bar",value:<text component>,width:<width>}}
 ```
 
